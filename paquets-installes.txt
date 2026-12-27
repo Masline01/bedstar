@@ -4,6 +4,7 @@ base-system-0.114_2
 brltty-6.9.1_1
 btop-1.4.8_1
 chrony-4.9_1
+cronie-1.8.0_1
 cryptsetup-2.8.9_1
 dejavu-fonts-ttf-2.37_3
 dialog-1.3.20260107_1
