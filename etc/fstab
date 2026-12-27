@@ -1,0 +1,3 @@
+UUID=2421da2e-028b-428d-879f-b0926302c998 / ext4 defaults 0 0
+UUID=CADA-F39F /boot/efi vfat defaults 0 0
+tmpfs /tmp tmpfs defaults,nosuid,nodev 0 0
